@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./assets/github-avatar.jpg" width="180" alt="Sunny Pathak - GitHub Avatar" />
+<img src="./github-avatar.jpg" width="180" alt="Sunny Pathak - GitHub Avatar" />
 
 <br/>
 
